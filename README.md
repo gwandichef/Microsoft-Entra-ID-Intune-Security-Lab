@@ -50,6 +50,7 @@ restrictions, and device compliance checks.
 
 ## Screenshots
 <img width="959" height="498" alt="image" src="https://github.com/user-attachments/assets/c1fb0a45-5356-469b-9380-f0bbf94931ae" />
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/c3005570-133e-4b8a-bd9a-92c80d24a5fc" />
 
 
 
